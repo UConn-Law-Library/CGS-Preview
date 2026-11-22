@@ -1,4 +1,4 @@
-const DATA_RELEASE_ID = "5114fb52fa4f5339df461500c80f9eac69b9d7aae197c09d9a8a44e62e2a55c5";
+const DATA_RELEASE_ID = "db13f81361c234329ee1e1aed290fffa5f13d4dc081e9a6fea04bd39bb355755";
 
 // Dispatched on the page when the service worker refuses a request from an older release.
 export const DATA_RELEASE_CHANGED_EVENT = "cgs:data-release-changed";
